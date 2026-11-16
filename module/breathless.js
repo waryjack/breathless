@@ -69,6 +69,7 @@ Hooks.once("init", () => {
         return game.settings.get('breathless', arg);
     });
 
+    /* Interference with Core ==> problem in GUI
     Handlebars.registerHelper("concat", function(...args){
         let result = "";
         for (let a of args) {
@@ -76,6 +77,7 @@ Hooks.once("init", () => {
         }
         return result;
     });
+    */
 
     Handlebars.registerHelper("getCustomName", function(a) {
         if (a == "none" || a == "None" || a == "") { return; }
