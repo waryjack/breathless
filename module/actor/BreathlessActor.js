@@ -41,10 +41,7 @@ export class BreathlessActor extends Actor {
             return;
         }
 
-        // let r = await new Roll("1"+die).evaluate({ async: true });
-        let r = new Roll('1'+die);
-        await r.roll();
-
+        let r = await new Roll("1"+die).evaluate({ async: true });
         let result = r.total;
 
         // step the die value down until reset
@@ -89,10 +86,7 @@ export class BreathlessActor extends Actor {
         let outcome = "";
 
         // if NOT used, then roll dice and toggle to "used"
-        // let r = await new Roll("1d12").evaluate({ async: true });
-        let r = new Roll('1d12');
-        await r.roll();
-
+        let r = await new Roll("1d12").evaluate({ async: true });
         let result = r.total;
         let die = "d12";
 
@@ -298,10 +292,10 @@ export class BreathlessActor extends Actor {
         console.log(data.roll_object[0]);
         console.log(data.roll_object);
         let template = 'systems/breathless/templates/msg/chatmessage.hbs';
-        foundry.applications.handlebars.renderTemplate(template, data).then((dlg) => {
+        renderTemplate(template, data).then((dlg) => {
             ChatMessage.create({
                 user:game.user_id,
-                // type:CONST.CHAT_MESSAGE_STYLES.ROLL,
+                type:CONST.CHAT_MESSAGE_TYPES.ROLL,
                 rolls: data.roll_object,
                 speaker: ChatMessage.getSpeaker(),
                 content: dlg

@@ -1,13 +1,13 @@
 /**
  * Extend the basic ActorSheet with some very simple modifications
- * @extends foundry.appv1.sheets.ActorSheet
+ * @extends {ActorSheet}
  */
-export class BreathlessActorSheet extends foundry.appv1.sheets.ActorSheet {
+export class BreathlessActorSheet extends ActorSheet {
 
     constructor(...args) {
         super(...args);
     
-        let width = 815;
+        let width = 775;
         let height = 710;
         if (this.actor.type == 'npc') {
             width = 310;
@@ -19,7 +19,7 @@ export class BreathlessActorSheet extends foundry.appv1.sheets.ActorSheet {
 
     /** @override */
     static get defaultOptions() {
-        return foundry.utils.mergeObject(super.defaultOptions, {
+        return mergeObject(super.defaultOptions, {
             classes: ['breathless', 'csbg', 'sheet', 'actor', 'actor-sheet'],
             left:120,
             tabs: [{ navSelector: ".sheet-tabs", contentSelector: ".sheet-body", initial: "main" }],
