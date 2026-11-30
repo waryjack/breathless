@@ -20,11 +20,11 @@ Hooks.once("init", () => {
     CONFIG.Actor.documentClass = BreathlessActor;
     CONFIG.Item.documentClass = BreathlessItem;
 
-    Actors.unregisterSheet("core", ActorSheet);
-    Items.unregisterSheet("core", ItemSheet);
+    foundry.documents.collections.Actors.unregisterSheet("core", foundry.appv1.sheets.ActorSheet);
+    foundry.documents.collections.Items.unregisterSheet("core", foundry.appv1.sheets.ItemSheet);
 
-    Actors.registerSheet("breathless", BreathlessActorSheet, { makeDefault: true });
-    Items.registerSheet("breathless", BreathlessItemSheet, { makeDefault: true });
+    foundry.documents.collections.Actors.registerSheet("breathless", BreathlessActorSheet, { makeDefault: true });
+    foundry.documents.collections.Items.registerSheet("breathless", BreathlessItemSheet, { makeDefault: true });
     
     // Register system settings
     registerSettings();
@@ -69,6 +69,7 @@ Hooks.once("init", () => {
         return game.settings.get('breathless', arg);
     });
 
+    /* Interference with Core ==> problem in GUI
     Handlebars.registerHelper("concat", function(...args){
         let result = "";
         for (let a of args) {
@@ -76,6 +77,7 @@ Hooks.once("init", () => {
         }
         return result;
     });
+    */
 
     Handlebars.registerHelper("getCustomName", function(a) {
         if (a == "none" || a == "None" || a == "") { return; }

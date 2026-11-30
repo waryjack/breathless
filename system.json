@@ -2,57 +2,66 @@
     "id": "breathless",
     "title": "Breathless System",
     "description": "Foundry VTT system for Fari RPG's Breathless system",
-    "version": "#{VERSION}#",
-    "authors":[
-      {
-        "name":"Chris Clouser",
-        "discord":"Cannyjack"
-      },
-      {
-        "name": "ephson",
-        "url": "https://github.com/philote",
-        "discord": "ephson",
-        "reddit": "u/ephson"
-      }
+    "version": "v1.0.0",
+    "authors": [
+        {
+            "name": "Chris Clouser",
+            "discord": "Cannyjack"
+        },
+        {
+            "name": "ephson",
+            "url": "https://github.com/philote",
+            "discord": "ephson",
+            "reddit": "u/ephson"
+        },
+        {
+            "name": "David 'Mystery Man From Outerspace' Bercovici",
+            "url": "https://serveurdavid.fr",
+            "discord": "mystery_man_from_outerpace"
+        }
     ],
     "compatibility": {
-      "minimum": 10,
-      "verified": "12.325",
-      "maximum": 12
-    }, 
-    "esmodules": ["module/breathless.js"],
-    "styles": ["css/breathless.css"],
+        "minimum": 13,
+        "verified": "14.371",
+        "maximum": 14
+    },
+    "esmodules": [
+        "module/breathless.js"
+    ],
+    "styles": [
+        "css/breathless.css"
+    ],
     "languages": [
-      {
-        "lang": "en",
-        "name": "English",
-        "path": "lang/en.json"
-      }
+        {
+            "lang": "en",
+            "name": "English",
+            "path": "lang/en.json"
+        }
     ],
     "primaryTokenAttribute": "stress",
-    "url": "#{URL}#",
-    "manifest": "#{MANIFEST}#",
-    "download": "#{DOWNLOAD}#",
+    "url": "https://github.com/Mystery-Man-From-Ouperspace/breathless",
+    "manifest": "https://github.com/Mystery-Man-From-Ouperspace/breathless/releases/download/breathless/system.json",
+    "download": "https://github.com/Mystery-Man-From-Ouperspace/breathless/releases/download/1.0.0/release-100.zip",
     "license": "LICENSE",
     "readme": "README.md",
-    "bugs": "https://github.com/waryjack/breathless/issues",
+    "bugs": "https://github.com/Mystery-Man-From-Ouperspace/breathless/issues",
     "media": [
-      {
-        "type": "screenshot",
-        "url": "https://raw.githubusercontent.com/waryjack/breathless/main/assets/screenshot.webp",
-        "loop": false,
-        "caption": "Breathless screenshot from Foundry VTT."
-      },
-      {
-        "type": "cover",
-        "url": "https://raw.githubusercontent.com/waryjack/breathless/main/assets/cover.webp",
-        "loop": false,
-        "caption": "Cover Images for the Unofficial Breathless package."
-      },
-      {
-        "type": "setup",
-        "url": "https://raw.githubusercontent.com/waryjack/breathless/main/assets/package_image.webp",
-        "thumbnail": "https://raw.githubusercontent.com/waryjack/breathless/main/assets/package_image_thumb.webp"
-      }
+        {
+            "type": "screenshot",
+            "url": "https://raw.githubusercontent.com/Mystery-Man-From-Ouperspace/breathless/main/assets/screenshot.webp",
+            "loop": false,
+            "caption": "Breathless screenshot from Foundry VTT."
+        },
+        {
+            "type": "cover",
+            "url": "https://raw.githubusercontent.com/Mystery-Man-From-Ouperspace/breathless/main/assets/cover.webp",
+            "loop": false,
+            "caption": "Cover Images for the Unofficial Breathless package."
+        },
+        {
+            "type": "setup",
+            "url": "https://raw.githubusercontent.com/Mystery-Man-From-Ouperspace/breathless/main/assets/package_image.webp",
+            "thumbnail": "https://raw.githubusercontent.com/Mystery-Man-From-Ouperspace/breathless/main/assets/package_image_thumb.webp"
+        }
     ]
 }

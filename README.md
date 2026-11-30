@@ -6,9 +6,9 @@ An unofficial, community-supported system for playing the Breathless TTRPGs (Cre
 - The Breathless Game: https://fari-rpgs.itch.io/breathless
 - The Breathless Games Collection: https://itch.io/c/2381440/breathless-games
 
-![](https://img.shields.io/badge/Foundry-v10-informational)
-![](https://img.shields.io/badge/Foundry-v11-informational)
-![](https://img.shields.io/badge/Foundry-v12-informational)
+![](https://img.shields.io/badge/Foundry-v13-informational)
+![](https://img.shields.io/badge/Foundry-v14-informational)
+
 <!--- Downloads @ Latest Badge -->
 ![Latest Release Download Count](https://img.shields.io/github/downloads/waryjack/breathless/latest/system.zip)
 <!--- Forge Bazaar Install % Badge -->
@@ -31,12 +31,12 @@ An unofficial, community-supported system for playing the Breathless TTRPGs (Cre
 - Ability add and use Gear, dice type will change with use
 - System settings to help modify the sheet to match different versions of Breathless games
 - Simple NPC Sheet
+- Dark & light versions of the character sheet, use settings to change
 
 ## To Be Done
 
 - Create a sample Loot table
 - Add a few Gasps as settings
-- Add a Dark version of the character sheet, use settings to change
 
 ## How to Install
 
@@ -44,6 +44,8 @@ You can install the latest released version of the system by using this manifest
 
 [Instructions](https://foundryvtt.com/article/tutorial/)
 Link: https://github.com/waryjack/breathless/releases/latest/download/system.json
+
+MMFO version (compatible v13 & v14): Click `Code > Download ZIP` then install manually into Foundry VTT.
 
 ## Content License Note
 
